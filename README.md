@@ -1,18 +1,18 @@
  <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:09090F,50:312E81,100:9333EA&height=230&section=header&text=AKIRA%20KIM&fontSize=65&fontColor=FFFFFF&fontAlignY=38&desc=DEVELOPMENT%20%7C%20SCIENCE%20%7C%20TECHNOLOGY&descAlignY=60&descSize=15&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080D1C,50:174A8B,100:F2C94C&height=230&section=header&text=AKIRA%20KIM&fontSize=65&fontColor=FFFFFF&fontAlignY=38&desc=DEVELOPMENT%20%7C%20SCIENCE%20%7C%20TECHNOLOGY&descAlignY=60&descSize=15&animation=fadeIn" />
 
 <a href="https://readme-typing-svg.demolab.com">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=750&lines=Software+Developer+%7C+Desenvolvedora+de+Software;Programming+%26+Robotics+Instructor;Professora+de+Programa%C3%A7%C3%A3o+%26+Rob%C3%B3tica;Artificial+Intelligence+%26+Scientific+Computing;Intelig%C3%AAncia+Artificial+%26+Ci%C3%AAncia;Game+Development+with+Luau+%7C+Roblox+Studio" alt="Bilingual typing animation" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=F2C94C&center=true&vCenter=true&width=750&lines=Software+Developer+%7C+Desenvolvedora+de+Software;Programming+%26+Robotics+Instructor;Professora+de+Programa%C3%A7%C3%A3o+%26+Rob%C3%B3tica;Artificial+Intelligence+%26+Scientific+Computing;Intelig%C3%AAncia+Artificial+%26+Ci%C3%AAncia;Game+Development+with+Luau+%7C+Roblox+Studio" alt="Bilingual typing animation" />
 </a>
 
 <br/>
 
 <a href="https://github.com/Akira-Kim">
-<img src="https://img.shields.io/badge/GitHub-Akira--Kim-181717?style=for-the-badge&logo=github" />
+<img src="https://img.shields.io/badge/GitHub-Akira--Kim-172554?style=for-the-badge&logo=github" />
 </a>
 <a href="https://www.linkedin.com/in/akira-bruno/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
+<img src="https://img.shields.io/badge/LinkedIn-Connect-1D4ED8?style=for-the-badge&logo=linkedin" />
 </a>
 
 <br/>
@@ -81,10 +81,10 @@ Gosto de explorar novas tecnologias, desenvolver projetos próprios e transforma
 <br/><br/>
 
 <a href="https://www.lua.org/">
-<img src="https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white" />
+<img src="https://img.shields.io/badge/Lua-173B70?style=for-the-badge&logo=lua&logoColor=white" />
 </a>
 <a href="https://luau.org/">
-<img src="https://img.shields.io/badge/Luau-00A2FF?style=for-the-badge&logo=roblox&logoColor=white" />
+<img src="https://img.shields.io/badge/Luau-2563EB?style=for-the-badge&logo=roblox&logoColor=white" />
 </a>
 
 <br/><br/>
@@ -216,13 +216,13 @@ Modelagem Matemática • Matemática Computacional • Simulação Numérica
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Akira-Kim&show_icons=true&hide_border=true&bg_color=09090F&title_color=A78BFA&icon_color=8B5CF6&text_color=CBD5E1&rank_icon=github" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Akira-Kim&show_icons=true&hide_border=true&bg_color=080D1C&title_color=F2C94C&icon_color=60A5FA&text_color=CBD5E1&rank_icon=github" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Akira-Kim&layout=compact&langs_count=10&hide_border=true&bg_color=09090F&title_color=A78BFA&text_color=CBD5E1" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Akira-Kim&layout=compact&langs_count=10&hide_border=true&bg_color=080D1C&title_color=F2C94C&text_color=CBD5E1" />
 
 <br/><br/>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=Akira-Kim&theme=transparent&hide_border=true&ring=A78BFA&fire=8B5CF6&currStreakLabel=A78BFA&sideLabels=CBD5E1&dates=94A3B8" />
+<img width="75%" src="https://streak-stats.demolab.com?user=Akira-Kim&theme=transparent&hide_border=true&ring=F2C94C&fire=60A5FA&currStreakLabel=F2C94C&sideLabels=CBD5E1&dates=94A3B8" />
 
 </div>
 
@@ -232,7 +232,7 @@ Modelagem Matemática • Matemática Computacional • Simulação Numérica
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Akira-Kim&bg_color=09090F&color=C4B5FD&line=8B5CF6&point=FFFFFF&area=true&hide_border=true&custom_title=Contribution%20Activity%20%7C%20Atividade%20de%20Contribui%C3%A7%C3%A3o" />
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Akira-Kim&bg_color=080D1C&color=F2C94C&line=3B82F6&point=FFFFFF&area=true&hide_border=true&custom_title=Contribution%20Activity%20%7C%20Atividade%20de%20Contribui%C3%A7%C3%A3o" />
 
 <br/>
 
@@ -286,7 +286,7 @@ Modelagem Matemática • Matemática Computacional • Simulação Numérica
 <br/>
 
 <a href="https://github.com/Akira-Kim">
-<img src="https://komarev.com/ghpvc/?username=Akira-Kim&style=for-the-badge&color=7C3AED&label=PROFILE+VIEWS" />
+<img src="https://komarev.com/ghpvc/?username=Akira-Kim&style=for-the-badge&color=F2C94C&label=PROFILE+VIEWS" />
 </a>
 
 <br/><br/>
